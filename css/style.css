@@ -1,0 +1,292 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    outline: 0;
+    box-sizing: border-box;
+}
+/* main div :start */
+.main{
+height: 800px;
+width: 800px;
+background: rgb(87, 43, 17);
+position: relative;
+margin: 200px;
+border-radius: 3%;
+transform: translate (-50%) (-50%);
+}
+
+.bg2{
+height: 650px;
+width: 650px;
+background: peachpuff;
+position: absolute;
+border-radius: 3%;
+top: 10%;
+left: 10%;
+transform: translate (-50%) (-50%);
+
+}
+.golla{
+height: 70px;
+width: 70px;
+background: cornflowerblue;
+position: absolute;
+border-radius: 50%;
+top: 9%;
+left: 9%;
+}
+.golla2{
+height: 70px;
+width: 70px;
+background: cornflowerblue;
+position: absolute;
+border-radius: 50%;
+top: 9%;
+left: 83%;
+}
+.golla3{
+    height: 70px;
+width: 70px;
+background:cornflowerblue;
+position: absolute;
+border-radius: 50%;
+top: 84%;
+left: 9%;
+}
+.golla4{
+    height: 70px;
+width: 70px;
+background:cornflowerblue;
+position: absolute;
+border-radius: 50%;
+top: 84%;
+left: 83%;
+}
+
+.dag1 {
+    height: 300px;
+    width: 7px;
+    background: black;
+    position: absolute;
+    top: 31%;
+    left: 20%;
+}
+.dag2 {
+    height: 300px;
+    width: 7px;
+    background: black;
+    position: absolute;
+    top: 31%;
+    left: 23%;
+}
+.dag3 {
+    height: 300px;
+    width: 7px;
+    background: black;
+    position: absolute;
+    top: 32%;
+    left: 81%;
+}
+.dag4 {
+    height: 300px;
+    width: 7px;
+    background: black;
+    position: absolute;
+    top: 32%;
+    left: 84%;
+}
+
+.dag5 {
+    height: 1%;
+    width: 300px;
+    background: black;
+    position: absolute;
+    top: 81%;
+    left: 32%;
+}
+
+.dag6 {
+    height: 1%;
+    width: 300px;
+    background: black;
+    position: absolute;
+    top: 84%;
+    left: 32%;
+}
+.dag7 {
+    height: 1%;
+    width: 300px;
+    background: black;
+    position: absolute;
+    top: 22%;
+    left: 32%;
+}
+.dag8 {
+    height: 1%;
+    width: 300px;
+    background: black;
+    position: absolute;
+    top: 19%;
+    left: 31%;
+}
+.gol1{
+ height: 60px;
+width: 60px;
+background: rgb(206, 13, 13);
+position: absolute;
+border-radius: 50%;
+top: 28%;
+left: 18%;   
+}
+.gol2{
+ height: 60px;
+width: 60px;
+background: rgb(206, 13, 13);
+position: absolute;
+border-radius: 50%;
+top: 66%;
+left: 18%;   
+}
+.gol3{
+ height: 60px;
+width: 60px;
+background: rgb(206, 13, 13);
+position: absolute;
+border-radius: 50%;
+top: 79%;
+left: 67%;   
+}
+.gol4{
+ height: 60px;
+width: 60px;
+background: rgb(206, 13, 13);
+position: absolute;
+border-radius: 50%;
+top: 79%;
+left: 27%;   
+}
+.gol5{
+ height: 60px;
+width: 60px;
+background: rgb(206, 13, 13);
+position: absolute;
+border-radius: 50%;
+top: 28%;
+left: 79%;   
+}
+.gol6{
+ height: 60px;
+width: 60px;
+background: rgb(206, 13, 13);
+position: absolute;
+border-radius: 50%;
+top: 66%;
+left: 79%;   
+}
+.gol7{
+ height: 60px;
+width: 60px;
+background: rgb(206, 13, 13);
+position: absolute;
+border-radius: 50%;
+top: 17%;
+left: 27%;   
+}
+.gol8{
+ height: 60px;
+width: 60px;
+background: rgb(206, 13, 13);
+position: absolute;
+border-radius: 50%;
+top: 17%;
+left: 67%;   
+}
+.gollah{
+height: 150px;
+width: 150px;
+background: rgb(206, 13, 13);
+border-radius: 50%;
+position: absolute;
+top: 44%;
+left: 43%;
+}
+.gollah2{
+height: 150px;
+width: 150px;
+background: cornflowerblue;
+border-radius: 50%;
+position: absolute;
+top: 0%;
+left: 0%;
+transform: translate(-50%)(-50%);
+clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+.goldad{
+ height: 60px;
+width: 60px;
+background: tomato;
+position: absolute;
+border-radius: 50%;
+top: 50%;
+left: 21%; 
+
+}
+.style1{
+ height: 100px;
+width: 100px;
+background: rgb(206, 13, 13);
+position: absolute;
+top: 64%;
+left: 26%; 
+clip-path: polygon(73% 0, 0% 103%, 100% 26%);
+
+}
+.style2 {
+    height: 100px;
+width: 100px;
+background: rgb(206, 13, 13);
+position: absolute;
+top: 65%;
+left: 65%; 
+clip-path: polygon(0 27%, 100% 100%, 28% 0);
+
+}
+.style3{
+  height: 100px;
+width: 100px;
+background: rgb(206, 13, 13);
+position: absolute;
+top: 26%;
+left: 64%;    
+clip-path: polygon(31% 100%, 100% 0%, 0 77%);
+}
+.style4 {
+  height: 100px;
+width: 100px;
+background: rgb(206, 13, 13);
+position: absolute;
+top: 26%;
+left: 26%;
+clip-path: polygon(100% 72%, 0 0, 72% 100%);
+
+}
+.golbaby{
+height: 50px;
+width: 50px;
+background: rgb(92, 6, 6);
+position: absolute;
+border-radius: 50%;
+top: 51%;
+left: 22%; 
+}
+.golbaby2{
+height: 40px;
+width: 40px;
+background: rgb(92, 6, 6);
+position: absolute;
+border-radius: 50%;
+top: 68%;
+left: 50%; 
+}
+
+
